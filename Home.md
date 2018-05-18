@@ -1,0 +1,55 @@
+This page provides brief instructions on using the OnlyM media playback software. It runs on Windows 10 and requires .NET framework 4.7
+
+# Installation
+
+Download and run the [OnlyMSetup.exe](https://github.com/AntonyCorbett/OnlyM/releases/latest) file. OnlyM doesn't install system DLLs, register files or otherwise mess with your system. When installation is complete, run OnlyM from the desktop shortcut or Windows Start menu.
+
+# Configuration
+
+## In Brief
+
+Select a display in the Settings page. Drag and drop media files (images, videos or audio files) into the OnlyM main window. Use the Play, Stop and Pause buttons to control playback. Note that images are automatically hidden when other media is displayed (e.g. you can start a video even when an image is currently being shown; the image will automatically close). However, videos and audio files must be manually stopped before other media can be displayed. 
+
+## In Detail
+
+This section describes each of the settings in detail. Note that I try to keep the documentation up-to-date and it may at times refer to functions or settings that are only available in a pre-release version of the software.
+
+**Display => Media Monitor** - OnlyM lists all of the display devices attached to your PC. Select the one you want to display media on.
+
+**Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown.
+
+**Media Files => Media Folder** - Specify the folder in which media files are stored. The main page has a 'folder' button that displays the contents of the folder in Windows explorer. The default location is "Documents\OnlyM\Media".
+
+**Media Files => Use embedded thumbnails when available** - Some videos contain embedded thumbnails (small representative images). When this option is checked OnlyM uses the embedded images, otherwise it creates its own.
+
+**Media Files => Purge Thumbnail Cache** - OnlyT maintains a cache of thumbnail images. You can purge the cache using this command (generally only needed if there appear to be problems with thumbnail display). 
+
+**Images => Fading Style** - Select a fading style to use with images (default is crossfade).
+
+**Images => Fading Speed** - Select a fading speed to use with images (default is normal).
+
+**Images => Cache images** - If checked, OnlyM caches recently used images (default is on).
+
+**Videos and Audio => Show subtitles if available** - If checked, OnlyM displays subtitles if they are found in the video. You can toggle this option even while a video is playing.
+
+**Videos and Audio => Allow position seeking** - If checked, OnlyM allows you to seek to a play position.
+
+**Videos and Audio => Allow scrubbing when paused** - If checked, OnlyM displays video frames as you seek to a play position (only works when the video is paused).
+
+**Videos and Audio => Allow pause** - If checked, OnlyM allows you to pause videos.
+
+Note - if your requirements always involve playing a video from start to end then you may choose to disable the "position seeking" and "pausing" functions.
+
+**Miscellaneous => Main window always on top** - If checks, the OnlyM window remains on top of others. Note that OnlyM automatically remains on top when media is being displayed.
+
+**Miscellaneous => Logging Level** - This refers to the level of detail that is recorded in the OnlyM log files. The levels appear in order of descending verbosity. The default value is "Information". It's important that you DO NOT set the level to Debug or Verbose unless investigating a problem. The log files are stored in "Documents\OnlyM\Logs".
+
+# Operation
+
+Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop media files into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc.
+
+Display media using the Play / Stop button.
+
+# Log
+
+OnlyM maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the "Documents\OnlyM\Logs" folder.
