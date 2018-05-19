@@ -18,6 +18,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown.
 
+**Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with JW Library over use of the media display. See more information here.
+
 **Media Files => Media Folder** - Specify the folder in which media files are stored. The main page has a 'folder' button that displays the contents of the folder in Windows explorer. The default location is "Documents\OnlyM\Media".
 
 **Media Files => Use embedded thumbnails when available** - Some videos contain embedded thumbnails (small representative images). When this option is checked OnlyM uses the embedded images, otherwise it creates its own.
@@ -37,6 +39,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 **Videos and Audio => Allow scrubbing when paused** - If checked, OnlyM displays video frames as you seek to a play position (only works when the video is paused).
 
 **Videos and Audio => Allow pause** - If checked, OnlyM allows you to pause videos.
+
+**Videos and Audio => Confirm when stopping** - If checked, OnlyM prompts you to confirm when stopping playback of media. This feature operates after a few seconds of playback (allowing you to quickly stop media that was started in error). 
 
 Note - if your requirements always involve playing a video from start to end then you may choose to disable the "position seeking" and "pausing" functions.
 
