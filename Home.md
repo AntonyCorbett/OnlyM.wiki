@@ -18,7 +18,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown.
 
-**Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with JW Library over use of the media display. See more information here.
+**Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with JW Library over use of the media display. See more information [[here|JW-Library-Compatibility]].
 
 **Media Files => Media Folder** - Specify the folder in which media files are stored. The main page has a 'folder' button that displays the contents of the folder in Windows explorer. The default location is "Documents\OnlyM\Media".
 
