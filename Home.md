@@ -18,6 +18,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown.
 
+**Display => Include "Blank Screen" item** - If checked, an item entitled "Blank Screen" is shown at the top of the media list. Note that this option is only available when there is no "Permanent backdrop", and it allows you to blank the screen inbetween media playback where appropriate.
+
 **Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with JW Library over use of the media display. See more information [[here|JW-Library-Compatibility]].
 
 **Media Files => Media Folder** - Specify the folder in which media files are stored. The main page has a 'folder' button that displays the contents of the folder in Windows explorer. The default location is "Documents\OnlyM\Media".
@@ -43,6 +45,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 **Videos and Audio => Confirm when stopping** - If checked, OnlyM prompts you to confirm when stopping playback of media. This feature operates after a few seconds of playback (allowing you to quickly stop media that was started in error). 
 
 Note - if your requirements always involve playing a video from start to end then you may choose to disable the "position seeking" and "pausing" functions.
+
+**Margins** - Specify any screen margins when rendering videos and images. This can be useful if your media display is a projector and you prefer to restrict media to a small portion of the screen.
 
 **Miscellaneous => Main window always on top** - If checks, the OnlyM window remains on top of others. Note that OnlyM automatically remains on top when media is being displayed.
 
