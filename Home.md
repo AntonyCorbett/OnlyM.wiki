@@ -22,7 +22,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with JW Library over use of the media display. See more information [[here|JW-Library-Compatibility]].
 
-**Media Files => Media Folder** - Specify the folder in which media files are stored. The main page has a 'folder' button that displays the contents of the folder in Windows explorer. The default location is "Documents\OnlyM\Media".
+**Media Files => Media Folder** - Specify the folder in which media files are stored. Use the drop-down list to select from recently-used folders. The main page has a 'folder' button that displays the contents of the folder in Windows explorer. The default location is "Documents\OnlyM\Media".
 
 **Media Files => Use embedded thumbnails when available** - Some videos contain embedded thumbnails (small representative images). When this option is checked OnlyM uses the embedded images, otherwise it creates its own.
 
