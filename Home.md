@@ -60,6 +60,8 @@ Manage files using Windows Explorer (click the Folder button at the bottom of th
 
 Display media using the Play / Stop button.
 
+If the Command Panel is enabled (see Settings page => Media Files => Enable command panel), you can open an item's command panel and hide or delete it.
+
 # Log
 
 OnlyM maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the "Documents\OnlyM\Logs" folder.
