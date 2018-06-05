@@ -60,7 +60,7 @@ Manage files using Windows Explorer (click the Folder button at the bottom of th
 
 Display media using the Play / Stop button.
 
-If the Command Panel is enabled (see Settings page => Media Files => Enable command panel), you can open an item's command panel and hide or delete it.
+If the Command Panel is enabled (see Settings page => Media Files => Enable command panel), you can open an item's command panel and use the **Hide** and **Delete** buttons.
 
 # Log
 
