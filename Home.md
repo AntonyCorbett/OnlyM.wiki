@@ -26,6 +26,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Media Files => Use embedded thumbnails when available** - Some videos contain embedded thumbnails (small representative images). When this option is checked OnlyM uses the embedded images, otherwise it creates its own.
 
+**Media Files => Enable command panel** - If checked, OnlyM displays a command panel button to the left of the media items. The panel contains commands to Hide and Delete the item. Note that the Delete command actually removes the file from disk.
+
 **Media Files => Purge Thumbnail Cache** - OnlyT maintains a cache of thumbnail images. You can purge the cache using this command (generally only needed if there appear to be problems with thumbnail display). 
 
 **Images => Fading Style** - Select a fading style to use with images (default is crossfade).
