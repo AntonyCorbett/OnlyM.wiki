@@ -18,7 +18,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown. This option is disabled when you choose "JW Library compatibility mode" since JW Library must be allowed to display media on the same monitor.
 
-**Display => Include "Blank Screen" item** - If checked, an item entitled "Blank Screen" is shown at the top of the media list. Note that this option is only available when there is no "Permanent backdrop", and it allows you to blank the screen inbetween media playback where appropriate.
+**Display => Include "Blank Screen" item** - If checked, an item entitled "Blank Screen" is shown at the top of the media list. Note that this option is only available when there is no "Permanent backdrop", and it allows you to blank the screen in between media playback where appropriate.
 
 **Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with JW Library over use of the media display. See more information [[here|JW-Library-Compatibility]]. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitor.
 
@@ -28,7 +28,9 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Media Files => Enable command panel** - If checked, OnlyM displays a command panel button to the left of the media items. The panel contains commands to Hide and Delete the item. Note that the Delete command actually removes the file from disk.
 
-**Media Files => Purge Thumbnail Cache** - OnlyT maintains a cache of thumbnail images. You can purge the cache using this command (generally only needed if there appear to be problems with thumbnail display). 
+**Media Files => Maximum number of items** - OnlyM is not designed to manage hundreds of media items. If you specify a media folder that contains a large number of files it may take a little while for the application to display the items and thumbnail images. You can set a suitable limit here. The default value is 50.
+
+**Media Files => Purge Thumbnail Cache** - OnlyM maintains a cache of thumbnail images. You can purge the cache using this command (generally only needed if there appear to be problems with thumbnail display). 
 
 **Images => Fading Style** - Select a fading style to use with images (default is crossfade).
 
