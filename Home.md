@@ -50,7 +50,7 @@ Note - if your requirements always involve playing a video from start to end the
 
 **Margins** - Specify any screen margins when rendering videos and images. This can be useful if your media display is a projector and you prefer to restrict media to a small portion of the screen.
 
-**Miscellaneous => Current date** - When OnlyM is launched, this is always set to the current date. The date is used when establishing which (if any) calendar sub-folder is to be used. You can set a different date when testing that your [[Calendar Folders]] are configured correctly.
+**Miscellaneous => Current date** - When OnlyM is launched, this is always set to the current date. The date is used when establishing which (if any) calendar sub-folder is to be used. You should only need to change the date when testing that your [[Calendar Folders]] are configured correctly.
 
 **Miscellaneous => Main window always on top** - If checked, the OnlyM window remains on top of others. Note that OnlyM automatically remains on top when media is being displayed.
 
