@@ -10,4 +10,4 @@ You can plan to include a list of media next Sunday (suppose that is 10 June 201
 
 This is called the **Calendar Folder** for that date. The folder naming convention is strict; it must consist of the year (4 digits), month (digits) and day of the month separated by hyphens. OnlyM will always include the media files located in the specified media folder _and_ those it finds in any calendar folder.
 
-If you use this feature it's a good idea to purge the sub-folders from time to time to avoid using excessive disk space and to help OnlyM performance.
+If you use this feature it's a good idea to purge the sub-folders from time to time to avoid using excessive disk space and to help OnlyM performance. Additionally, please use the **Current date** option in the **Settings** page to check that a folder is working correctly.
