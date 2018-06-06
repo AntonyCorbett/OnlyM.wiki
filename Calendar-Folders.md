@@ -1,0 +1,1 @@
+Calendar folders can be used to plan in advance which media files are required on each day of a meeting or event.
