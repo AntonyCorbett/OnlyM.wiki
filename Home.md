@@ -24,7 +24,9 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Media Files => Media Folder** - Specify the folder in which media files are stored. Use the drop-down list to select from recently-used folders. Note that, for your convenience, the main page has a 'folder' button that displays the contents of the folder in Windows explorer. The default location is "Documents\OnlyM\Media". Please also see [[here|Calendar Folders]] for details of calendar sub-folders.
 
-**Media Files => Use embedded thumbnails when available** - Some videos contain embedded thumbnails (small representative images). When this option is checked OnlyM uses the embedded images, otherwise it creates its own.
+**Media Files => Use embedded thumbnails where available** - Some videos contain embedded thumbnails (small representative images). When this option is checked OnlyM uses the embedded images, otherwise it creates its own.
+
+**Media Files => Use embedded titles where available** - Some media files contain embedded titles. When this option is checked OnlyM refers to the media by its embedded title, otherwise it uses the file name.
 
 **Media Files => Enable command panel** - If checked, OnlyM displays a command panel button to the left of the media items. The panel contains commands to Hide and Delete the item. Note that the Delete command actually removes the file from disk.
 
@@ -45,6 +47,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 **Videos and Audio => Allow scrubbing when paused** - If checked, OnlyM displays video frames as you seek to a play position (only works when the video is paused).
 
 **Videos and Audio => Allow pause** - If checked, OnlyM allows you to pause videos.
+
+**Videos and Audio => Show 'Freeze' command in Command Panel** - If checked, OnlyM display a checkbox entitled "Freeze" in the command panel for video items. When the "Freeze" option is checked the video automatically pauses at the final frame.
 
 **Videos and Audio => Confirm when stopping** - If checked, OnlyM prompts you to confirm when stopping playback of media. This feature operates after a few seconds of playback (allowing you to quickly stop media that was started in error). 
 
