@@ -20,7 +20,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => Include "Blank Screen" item** - If checked, an item entitled "Blank Screen" is shown at the top of the media list. Note that this option is only available when there is no "Permanent backdrop", and it allows you to blank the screen in between media playback where appropriate.
 
-**Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with JW Library over use of the media display. See more information [[here|JW-Library-Compatibility]]. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitor.
+**Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the media display. See more information [[here|JW-Library-Compatibility]]. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitor.
 
 **Media Files => Media Folder** - Specify the folder in which media files are stored. Use the drop-down list to select from recently-used folders. Note that, for your convenience, the main page has a 'folder' button that displays the contents of the folder in Windows explorer. The default location is "Documents\OnlyM\Media". Please also see [[here|Calendar Folders]] for details of calendar sub-folders.
 
