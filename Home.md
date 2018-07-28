@@ -70,6 +70,16 @@ Display media using the Play / Stop button.
 
 If the Command Panel is enabled (see Settings page => Media Files => Enable command panel), you can open an item's command panel and use the **Hide** and **Delete** buttons.
 
+## Command-Line Options
+
+You can specify the "/id=" command-line option to include a unique identifier when storing settings. For example, if you append "/id=Warwick" (without the quotation marks) to the target of an OnlyM desktop shortcut and then launch the program, your settings will be specific to the "Warwick" shortcut.
+
+The "--nogpu" switch can be specified if you want to disable all hardware graphics acceleration for the OnlyM application. This should only be used if the main window does not render properly (very occasionally a graphics device driver is incompatible with Microsoft WPF applications).
+
+The "--nosettings" switch can be specified if you want to hide the "Settings" button.
+
+The "--nofolder" switch can be specified if you want to hide the "Media folder" button.
+
 # Log
 
 OnlyM maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the "Documents\OnlyM\Logs" folder.
