@@ -66,7 +66,7 @@ Note - if your requirements always involve playing a video from start to end the
 
 Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop media files into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc.
 
-Display media using the Play / Stop button.
+Display media using the Play / Stop button. Note that it is possible to show image files and play audio files simultaneously. 
 
 If the Command Panel is enabled (see Settings page => Media Files => Enable command panel), you can open an item's command panel and use the **Hide** and **Delete** buttons.
 
