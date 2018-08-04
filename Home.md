@@ -80,6 +80,8 @@ The "--nosettings" switch can be specified if you want to hide the "Settings" bu
 
 The "--nofolder" switch can be specified if you want to hide the "Media folder" button.
 
+The "/source=" option can be used to specify the media folder (overriding the value in the application Settings page).
+
 # Log
 
 OnlyM maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the "Documents\OnlyM\Logs" folder.
