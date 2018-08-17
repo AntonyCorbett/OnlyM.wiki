@@ -3,10 +3,11 @@ JW Library is the recommended software for media playback at Kingdom Halls.  How
 1. Set the "JW Library compatibility mode" in OnlyM settings.
 1. Make sure the Windows desktop background is black. This minimizes the distraction caused when control changes from one application to the other.
 1. Before starting media in JW Library please ensure that OnlyM is not displaying media.
+1. If you open or use other applications while OnlyM is displaying media it will not be able to restore the JW Library media window.
 
 ### Technical note on the JW Library JWL media window
 
-This information applies to version 10.4.24257 of JW Library for Windows.
+This information was correct at July 2018 (version 10.4.24257 of JW Library for Windows).
 
 In Windows 10 UWP apps there is an optional "full-screen" mode for applications and its windows. You can see this by opening JWL and pressing SHIFT-WIN-ENTER. Notice that this makes JW Library full-screen with no title bar. When in this mode, the application will automatically minimize when another application is brought to the fore on the same monitor (this is apparently a tablet-friendly feature but is not disabled by turning tablet mode off). Use SHIFT-WIN-ENTER to toggle between modes.
 
