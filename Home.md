@@ -40,6 +40,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Images => Cache images** - If checked, OnlyM caches recently used images (default is on).
 
+**Videos and Audio => Rendering Engine** - Select either "Media Foundation" (the default) or "Ffmpeg". Media Foundation is less resource intensive but Ffmpeg can play more types of video file without having to install special codecs.
+
 **Videos and Audio => Show subtitles if available** - If checked, OnlyM displays subtitles if they are found in the video. You can toggle this option even while a video is playing.
 
 **Videos and Audio => Allow position seeking** - If checked, OnlyM allows you to seek to a play position.
