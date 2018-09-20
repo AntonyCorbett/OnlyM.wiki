@@ -86,7 +86,7 @@ The "--nofolder" switch can be specified if you want to hide the "Media folder" 
 
 The "/source=" option can be used to specify the media folder (overriding the value in the application Settings page).
 
-# Audio / Video Sync
+## Audio / Video Sync
 
 If video playback lags behind the audio you may benefit from using a tool to delay the audio. The "Equalizer APO" utility can be used to add a configurable delay and help synchronise audio and video. See the following link:
 
