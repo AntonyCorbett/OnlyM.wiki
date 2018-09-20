@@ -86,6 +86,14 @@ The "--nofolder" switch can be specified if you want to hide the "Media folder" 
 
 The "/source=" option can be used to specify the media folder (overriding the value in the application Settings page).
 
+# Audio / Video Sync
+
+If video playback lags behind the audio you may benefit from using a tool to delay the audio. The "Equalizer APO" utility can be used to add a configurable delay and help synchronise audio and video. See the following link:
+
+[https://equalizerapo.com/](https://equalizerapo.com/)
+
+This helps when synchronisation problems are caused by the hardware pipeline.
+
 # Log
 
 OnlyM maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the "Documents\OnlyM\Logs" folder.
