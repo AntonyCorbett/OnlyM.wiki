@@ -8,11 +8,19 @@ Download and run the [OnlyMSetup.exe](https://github.com/AntonyCorbett/OnlyM/rel
 
 ## In Brief
 
-Select a display in the Settings page. Drag and drop media files (images, videos or audio files) into the OnlyM main window. Use the Play, Stop and Pause buttons to control playback. Note that images are automatically hidden when other media is displayed (e.g. you can start a video even when an image is currently being shown; the image will automatically close). However, videos and audio files must be manually stopped before other media can be displayed. 
+Select a display in the Settings page. Drag and drop media files into the OnlyM main window. Use the Play, Stop and Pause buttons to control playback. Note that images are automatically hidden when other media is displayed (e.g. you can start a video even when an image is currently being shown; the image will automatically close). OnlyM supportes the following media types:
+
+* Images
+* Videos
+* Scripture slideshows (from OnlyV)
+* Audio files 
+* Websites
 
 ## In Detail
 
 This section describes each of the settings in detail. Note that I try to keep the documentation up-to-date and it may at times refer to functions or settings that are only available in a pre-release version of the software.
+
+### Display
 
 **Display => Media Monitor** - OnlyM lists all of the display devices attached to your PC. Select the one you want to display media on.
 
@@ -22,6 +30,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the media display. See more information [[here|JW-Library-Compatibility]]. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitor.
 
+### Media Files
+
 **Media Files => Media Folder** - Specify the folder in which media files are stored. Use the drop-down list to select from recently-used folders. Note that, for your convenience, the main page has a 'folder' button that displays the contents of the folder in Windows explorer. The default location is "Documents\OnlyM\Media". Please also see [[here|Calendar Folders]] for details of calendar sub-folders.
 
 **Media Files => Use embedded thumbnails where available** - Some videos contain embedded thumbnails (small representative images). When this option is checked OnlyM uses the embedded images, otherwise it creates its own.
@@ -30,9 +40,25 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Media Files => Enable command panel** - If checked, OnlyM displays a command panel button to the left of the media items. The panel contains commands to Hide and Delete the item. Note that the Delete command actually removes the file from disk.
 
-**Media Files => Maximum number of items** - OnlyM is not designed to manage hundreds of media items. If you specify a media folder that contains a large number of files it may take a little while for the application to display the items and thumbnail images. You can set a suitable limit here. The default value is 50.
+**Media Files => Maximum number of items** - OnlyM is _not_ designed to manage hundreds of media items. If you specify a media folder that contains a large number of files it may take a little while for the application to display the items and thumbnail images. You can set a suitable limit here. The default value is 50.
 
 **Media Files => Purge Thumbnail Cache** - OnlyM maintains a cache of thumbnail images. You can purge the cache using this command (generally only needed if there appear to be problems with thumbnail display). 
+
+### Web
+
+**Web => Magnifier shape** - Select the shape of the web page magnifier. This can also be modified in the toolbar of the presented web page itself.
+
+**Web => Magnifier size** - Select the size of the web page magnifier. This can also be modified in the toolbar of the presented web page itself.
+
+**Web => Magnifier magnification level** - Use the slider to specify magnification level of the web page magnifier. 
+
+**Web => Page zoom increment** - Use the slider to specify the web page zoom increment. The presented web page contains buttons on the top right of the window that allow you to change the page zoom level.
+
+**Web => Magnifier frame thickness** - Use the slider to specify the thickness or the mangification tool border.
+
+**Web => Purge browser cache** - Click to purge the browser cache. If you have difficulty displaying a page this might help. The cache is purged when you next restart OnlyM.
+
+### Images
 
 **Images => Fading Style** - Select a fading style to use with images (default is crossfade).
 
@@ -43,6 +69,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 **Images => Auto-rotate** - If checked, OnlyM automatically rotates images according to any embedded EXIF metadata. The images files (stored in the media folder) will actually be modified and the EXIF data removed.
 
 **Videos and Audio => Rendering Engine** - Select either "Media Foundation" (the default) or "Ffmpeg". Media Foundation is less resource intensive but Ffmpeg can play more types of video file without having to install special codecs.
+
+### Videos and Audio
 
 **Videos and Audio => Show subtitles if available** - If checked, OnlyM displays subtitles if they are found in the video. You can toggle this option even while a video is playing.
 
@@ -58,13 +86,19 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 Note - if your requirements always involve playing a video from start to end then you may choose to disable the "position seeking" and "pausing" functions to avoid the risk of accidents!
 
-**Margins** - Specify any screen margins when rendering videos and images. This can be useful if your media display is a projector and you prefer to restrict media to a small portion of the screen.
+### Margins
+
+**Margins** - Specify any screen margins when rendering videos, images and websites. This can be useful if your media display is a projector and you prefer to restrict media to a small portion of the screen.
+
+### Miscellaneous
 
 **Miscellaneous => Current date** - When OnlyM is launched, this is always set to the current date. The date is used when establishing which (if any) calendar sub-folder is to be used. You should only need to change the date when testing that your [[Calendar Folders]] are configured correctly.
 
 **Miscellaneous => Main window always on top** - If checked, the OnlyM window remains on top of others. Note that OnlyM automatically remains on top when media is being displayed.
 
 **Miscellaneous => Logging Level** - This refers to the level of detail that is recorded in the OnlyM log files. The levels appear in order of descending verbosity. The default value is "Information". It's important that you DO NOT set the level to Debug or Verbose unless investigating a problem. The log files are stored in "Documents\OnlyM\Logs".
+
+**Miscellaneous => Language** - Select a user-interface language and restart OnlyM.
 
 # Operation
 
