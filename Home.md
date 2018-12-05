@@ -102,11 +102,13 @@ Note - if your requirements always involve playing a video from start to end the
 
 # Operation
 
-Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop media files into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc.
+Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop media files into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc. Also see [[here|Calendar Folders]] for details of calendar sub-folders.
 
 Display media using the Play / Stop button. Note that it is possible to show image files and play audio files simultaneously. 
 
 If the Command Panel is enabled (see Settings page => Media Files => Enable command panel), you can open an item's command panel and use the **Hide** and **Delete** buttons.
+
+To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). The built-in web browser is based on Chromium and is designed for good presentation rather than performance. It features a magnifier tool (F7 to toggle) which can be square or circular (F8), and resized (F9 and F10). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar), OnlyM will save the zoom settings for each website.
 
 ## Command-Line Options
 
