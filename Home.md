@@ -112,7 +112,7 @@ If the Command Panel is enabled (see Settings page => Media Files => Enable comm
 
 ## Websites
 
-To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). The built-in web browser is based on Chromium and is designed for good presentation rather than performance (see "Website Caveats" below). It features a magnifier tool (F7 to toggle) which can be square or circular (F8), and resized (F9 and F10). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar), OnlyM will save the zoom settings for each website.
+To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). The built-in web browser is based on Chromium and is designed for good presentation rather than performance (see "Website Caveats" below). It features a magnifier tool (F1 to toggle) which can be square or circular (F2), and resized (F3 and F4). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar), OnlyM will save the zoom settings for each website.
 
 Note that you _don't_ need Chrome or other Chromium-based browser installed on your machine; OnlyM includes the necessary libraries to run it's own built-in browser. 
 
