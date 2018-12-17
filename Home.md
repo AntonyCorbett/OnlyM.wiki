@@ -47,13 +47,13 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 ### Web
 
-**Web => Magnifier shape** - Select the shape of the web page magnifier. This can also be modified in the toolbar of the presented web page itself.
+**Web => Magnifier shape** - Select the shape of the web page magnifier. This can also be modified in the toolbar of the presented web page itself (or by using F2).
 
-**Web => Magnifier size** - Select the size of the web page magnifier. This can also be modified in the toolbar of the presented web page itself.
+**Web => Magnifier size** - Select the size of the web page magnifier. This can also be modified in the toolbar of the presented web page itself (or by using F3/F4).
 
 **Web => Magnifier magnification level** - Use the slider to specify magnification level of the web page magnifier. 
 
-**Web => Page zoom increment** - Use the slider to specify the web page zoom increment. The presented web page contains buttons on the top right of the window that allow you to change the page zoom level.
+**Web => Page zoom increment** - Use the slider to specify the web page zoom increment. The presented web page contains buttons on the top right of the window that allow you to change the page zoom level. You can also use Ctrl+, Ctrl- and Ctrl0 in the web page.
 
 **Web => Magnifier frame thickness** - Use the slider to specify the thickness or the mangification tool border.
 
@@ -113,7 +113,7 @@ If the Command Panel is enabled (see Settings page => Media Files => Enable comm
 
 ## Websites
 
-To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). The built-in web browser is based on Chromium and is designed for good presentation rather than performance (see "Website Caveats" below). It features a magnifier tool (F1 to toggle) which can be square or circular (F2), and resized (F3 and F4). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar), OnlyM will save the zoom settings for each website.
+To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). The built-in web browser is based on Chromium and is designed for good presentation rather than performance (see "Website Caveats" below). It features a magnifier tool (F1 to toggle) which can be square or circular (F2), and resized (F3 and F4). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar or Ctrl+, Ctrl- and Ctrl0), OnlyM will save the zoom settings for each website.
 
 Note that you _don't_ need Chrome or other Chromium-based browser installed on your machine; OnlyM includes the necessary libraries to run it's own built-in browser. 
 
