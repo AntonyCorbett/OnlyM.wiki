@@ -63,7 +63,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Web => Mirror enabled by default** - Ensures that the "Mirror" checkboxes are checked by default.
 
-**Web => Mirror zoom** - Use the slider to increase the magnifaction level in the mirror window (normally not necessary).
+**Web => Mirror zoom** - Use the slider to increase the magnification level in the mirror window (normally not necessary).
 
 ### Images
 
