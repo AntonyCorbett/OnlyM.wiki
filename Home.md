@@ -59,7 +59,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Web => Purge browser cache** - Click to purge the browser cache. If you have difficulty displaying a page this might help. The cache is purged when you next restart OnlyM.
 
-**Web => Allow mirror window** - If checked, OnlyM displays a "Mirror" checkbox in each website and PDF media item. This allows OnlyM to launch a separate window mirroring the contents of the media window - useful when the media window is displayed at some distance from the operator. Note that the mirror is shown on the same monitor as the OnlyM application window, and will only be shown if the media window appears on a different monitor. Note that you should close the mirror window using the ALT-Z key combination.
+**Web => Allow mirror window** - If checked, OnlyM displays a "Mirror" checkbox in each website and PDF media item. This allows OnlyM to launch a separate window mirroring the contents of the media window - useful when the media window is displayed at some distance from the operator. Note that the mirror is shown on the same monitor as the OnlyM application window, and will only be shown if the media window appears on a different monitor. You should close the mirror window using the ALT-Z key combination. Note that this feature requires a reasonably powerful PC so if you notice severe lag or interrupted display it may be best to uncheck the option.
 
 **Web => Mirror enabled by default** - Ensures that the "Mirror" checkboxes are checked by default.
 
