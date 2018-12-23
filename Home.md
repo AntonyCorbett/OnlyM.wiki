@@ -141,6 +141,8 @@ The "--nosettings" switch can be specified if you want to hide the "Settings" bu
 
 The "--nofolder" switch can be specified if you want to hide the "Media folder" button.
 
+The "--obs" switch is used only when working with OBS software (e.g. when creating software demos) and where you need to use Window Capture to create an OnlyM source. Without the switch OnlyM appears as a black window.
+
 The "/source=" option can be used to specify the media folder (overriding the value in the application Settings page).
 
 ## Audio / Video Sync
