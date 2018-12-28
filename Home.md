@@ -4,6 +4,8 @@ This page provides brief instructions on using the OnlyM media playback software
 
 Download and run the [OnlyMSetup.exe](https://github.com/AntonyCorbett/OnlyM/releases/latest) file. OnlyM doesn't install system DLLs, register files or otherwise mess with your system. When installation is complete, run OnlyM from the desktop shortcut or Windows Start menu.
 
+Please also see this note about [[Malware]].
+
 # Configuration
 
 ## In Brief
