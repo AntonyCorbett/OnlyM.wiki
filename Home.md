@@ -121,6 +121,8 @@ Display media using the Play / Stop button. Note that it is possible to show ima
 
 If the Command Panel is enabled (see Settings page => Media Files => Enable command panel), you can open an item's command panel and use the **Hide** and **Delete** buttons.
 
+See also [[Slideshows]]
+
 ## Websites
 
 To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). The built-in web browser is based on Chromium and is designed for good presentation rather than performance (see "Website Caveats" below). It features a magnifier tool (F1 to toggle) which can be square or circular (F2), and resized (F3 and F4). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar or Ctrl+, Ctrl- and Ctrl0), OnlyM will save the zoom settings for each website.
