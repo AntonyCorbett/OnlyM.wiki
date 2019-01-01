@@ -121,7 +121,7 @@ Display media using the Play / Stop button. Note that it is possible to show ima
 
 If the Command Panel is enabled (see Settings page => Media Files => Enable command panel), you can open an item's command panel and use the **Hide** and **Delete** buttons.
 
-See also [[Slideshows]]
+See also [[Slideshows]].
 
 ## Websites
 
