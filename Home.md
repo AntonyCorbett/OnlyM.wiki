@@ -14,7 +14,7 @@ Select a display in the Settings page. Drag and drop media files into the OnlyM 
 
 * Images
 * Videos
-* Scripture slideshows (from OnlyV)
+* Scripture [[slideshows]] (from OnlyV)
 * Audio files 
 * Websites
 * PDFs
