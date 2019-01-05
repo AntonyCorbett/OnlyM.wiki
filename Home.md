@@ -160,3 +160,7 @@ This helps when synchronisation problems are caused by the hardware pipeline.
 # Log
 
 OnlyM maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the "Documents\OnlyM\Logs" folder.
+
+# Tech Support
+
+If you need help or want to report report bugs please do so in the [Issues](https://github.com/AntonyCorbett/OnlyM/issues) page.
