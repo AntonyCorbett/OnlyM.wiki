@@ -163,4 +163,4 @@ OnlyM maintains a log (a simple text file) of activity which can be useful if yo
 
 # Tech Support
 
-If you need help or want to report report bugs please do so in the [Issues](https://github.com/AntonyCorbett/OnlyM/issues) page.
+If you need help or want to report report bugs please do so in the [Issues](https://github.com/AntonyCorbett/OnlyM/issues) page (use the **New issue** button and follow the instructions). Note that all of these pages are in the public domain.
