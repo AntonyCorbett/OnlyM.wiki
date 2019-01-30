@@ -33,7 +33,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the media display. See more information [[here|JW-Library-Compatibility]]. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitor.
 
-Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] which offers a better solution to the interoperation between JW Library and other media applications like OnlyM.
+Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] which offers a better solution to the interoperation between JW Library and other media applications like OnlyM. If you use JwlMediaWin then you don't need to enable JW Library compatibility mode.
 
 ### Media Files
 
