@@ -41,7 +41,7 @@ Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] whic
 
 **Media Files => Use embedded thumbnails where available** - Some videos contain embedded thumbnails (small representative images). When this option is checked OnlyM uses the embedded images, otherwise it creates its own.
 
-**Media Files => Use embedded titles where available** - Some media files contain embedded titles. When this option is checked OnlyM displays the embedded title at the top of the media item and the file name in smaller text underneath it. When the option is unchecked OnlyM simply displays the file name as the title. Note that items are always sorted alphanumerically by filename.
+**Media Files => Use embedded titles where available** - Some media files contain embedded titles. When this option is checked OnlyM displays the embedded title at the top of the media item and the file name in smaller text underneath it. When the option is unchecked OnlyM simply displays the file name as the title. Note that items are always sorted alphanumerically by file name.
 
 **Media Files => Enable command panel** - If checked, OnlyM displays a command panel button to the left of the media items. The panel contains commands to Hide and Delete the item. Note that the Delete command actually removes the file from disk.
 
