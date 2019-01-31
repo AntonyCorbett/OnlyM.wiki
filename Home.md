@@ -41,7 +41,7 @@ Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] whic
 
 **Media Files => Use embedded thumbnails where available** - Some videos contain embedded thumbnails (small representative images). When this option is checked OnlyM uses the embedded images, otherwise it creates its own.
 
-**Media Files => Use embedded titles where available** - Some media files contain embedded titles. When this option is checked OnlyM refers to the media by its embedded title, otherwise it uses the file name.
+**Media Files => Use embedded titles where available** - Some media files contain embedded titles. When this option is checked OnlyM displays the embedded title at the top of the media item and the file name in smaller text underneath it. When the option is unchecked OnlyM simply displays the file name as the title. Note that items are always sorted alphanumerically by filename.
 
 **Media Files => Enable command panel** - If checked, OnlyM displays a command panel button to the left of the media items. The panel contains commands to Hide and Delete the item. Note that the Delete command actually removes the file from disk.
 
@@ -117,7 +117,7 @@ Note - if your requirements always involve playing a video from start to end the
 
 ## General
 
-Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop media files into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc. Also see [[here|Calendar Folders]] for details of calendar sub-folders.
+Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop media files into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically by file name; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc. Also see [[here|Calendar Folders]] for details of calendar sub-folders.
 
 Display media using the Play / Stop button. Note that it is possible to show image files and play audio files simultaneously. 
 
