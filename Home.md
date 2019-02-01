@@ -117,7 +117,7 @@ Note - if your requirements always involve playing a video from start to end the
 
 ## General
 
-Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop media files into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically by file name; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc. Also see [[here|Calendar Folders]] for details of calendar sub-folders.
+Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop media files (or URLs that point to media files) into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically by file name; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc. Also see [[here|Calendar Folders]] for details of calendar sub-folders.
 
 Display media using the Play / Stop button. Note that it is possible to show image files and play audio files simultaneously. 
 
@@ -127,7 +127,7 @@ See also [[Slideshows]].
 
 ## Websites
 
-To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). The built-in web browser is based on Chromium and is designed for good presentation rather than performance (see "Website Caveats" below). It features a magnifier tool (F1 to toggle) which can be square or circular (F2), and resized (F3 and F4). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar or Ctrl+, Ctrl- and Ctrl0), OnlyM will save the zoom settings for each website.
+To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). Alternatively drag and drop (or copy / paste) a web page address into the OnlyM main window. The built-in web browser is based on Chromium and is designed for good presentation rather than performance (see "Website Caveats" below). It features a magnifier tool (F1 to toggle) which can be square or circular (F2), and resized (F3 and F4). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar or Ctrl+, Ctrl- and Ctrl0), OnlyM will save the zoom settings for each website.
 
 When displaying websites and PDFs, a mirrored window is also available (depending on your OnlyM settings). This allows you to view the contents of the media display on your main monitor and is useful if the media display is located at some distance - it can make it easier to navigate a website.
 
