@@ -127,7 +127,7 @@ See also [[Slideshows]].
 
 ## Websites
 
-To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). Alternatively drag and drop (or copy / paste) a web page address into the OnlyM main window. The built-in web browser is based on Chromium and is designed for good presentation rather than performance (see "Website Caveats" below). It features a magnifier tool (F1 to toggle) which can be square or circular (F2), and resized (F3 and F4). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar or Ctrl+, Ctrl- and Ctrl0), OnlyM will save the zoom settings for each website.
+To present websites, use web page shortcuts (right-click in the Windows Explorer folder, select New => Shortcut...). Alternatively drag and drop (or copy / paste) a web page address (or a list of addresses) into the OnlyM main window. The built-in web browser is based on Chromium and is designed for good presentation rather than performance (see "Website Caveats" below). It features a magnifier tool (F1 to toggle) which can be square or circular (F2), and resized (F3 and F4). Experiment with the toolbar buttons. When zooming a page (buttons far right of the toolbar or Ctrl+, Ctrl- and Ctrl0), OnlyM will save the zoom settings for each website.
 
 When displaying websites and PDFs, a mirrored window is also available (depending on your OnlyM settings). This allows you to view the contents of the media display on your main monitor and is useful if the media display is located at some distance - it can make it easier to navigate a website.
 
