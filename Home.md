@@ -87,7 +87,7 @@ Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] whic
 
 **Videos and Audio => Show subtitles if available** - If checked, OnlyM displays subtitles if they are found in the video. You can toggle this option even while a video is playing.
 
-**Videos and Audio => Allow position seeking** - If checked, OnlyM allows you to seek to a play position.
+**Videos and Audio => Allow position seeking** - If checked, OnlyM allows you to seek to a play position using a slider. You can also use the "Start Time" dialog (there's a small button to the right of the playback time).
 
 **Videos and Audio => Allow scrubbing when paused** - If checked, OnlyM displays video frames as you seek to a play position (only works when the video is paused).
 
