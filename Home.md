@@ -81,9 +81,9 @@ Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] whic
 
 **Images => Auto-rotate** - If checked, OnlyM automatically rotates images according to any embedded EXIF metadata. The images files (stored in the media folder) will actually be modified and the EXIF data removed.
 
-**Videos and Audio => Rendering Engine** - Select either "Media Foundation" (the default) or "Ffmpeg". Media Foundation is less resource intensive but Ffmpeg can play more types of video file without having to install special codecs.
-
 ### Videos and Audio
+
+**Videos and Audio => Rendering Engine** - Select either "Media Foundation" (the default) or "Ffmpeg". Media Foundation is less resource intensive but Ffmpeg can play more types of video file without having to install special codecs.
 
 **Videos and Audio => Show subtitles if available** - If checked, OnlyM displays subtitles if they are found in the video. You can toggle this option even while a video is playing.
 
