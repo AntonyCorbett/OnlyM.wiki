@@ -149,8 +149,6 @@ The "--nofolder" switch can be specified if you want to hide the "Media folder" 
 
 The "--novidfix" switch is used to turn off the OnlyM code that works around a bug in WPF MediaFoundation rendering of videos on a secondary monitor. This is an advanced setting and you should only use it if you have implemented your own fix (e.g. by changing the codec used by MediaFoundation).
 
-The "--obs" switch is used only when working with OBS software (e.g. when creating software demos) and where you need to use Window Capture to create an OnlyM source. Without the switch OnlyM appears as a black window.
-
 The "/source=" option can be used to specify the media folder (overriding the value in the application Settings page).
 
 ## Audio / Video Sync
