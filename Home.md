@@ -27,7 +27,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => Media Monitor** - OnlyM lists all of the display devices attached to your PC. Select the one you want to display media on.
 
-**Display => Windowed** - Check this box if you want to display media in a movable/sizeable window rather than on a specific monitor. This can be useful when you want to include the media in a composite scene for broadcast.
+**Display => Windowed** - Check this box if you want to display media in a movable/sizeable window rather than on a specific monitor. This can be useful when you want to include the media in a composite scene for broadcast. Note that although the window has no title bar you can move the it by clicking and dragging with the mouse anywhere in the window (providing there is no interactive content being displayed).
 
 **Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown. This option is disabled when you choose "JW Library compatibility mode" since JW Library must be allowed to display media on the same monitor.
 
