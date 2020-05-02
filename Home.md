@@ -29,7 +29,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => Windowed** - Check this box if you want to display media in a movable/sizeable window rather than on a specific monitor. This can be useful when you want to include the media in a composite scene for broadcast. Note that although the window has no title bar you can move the it by clicking and dragging with the mouse anywhere in the window (providing there is no interactive content being displayed).
 
-**NOTE:** When using windowed mode, OnlyM will fail to render the H.264 video codec on some display drivers when the media window is enitrely outside of the pimary display device. This is caused by a bug in the Microsoft WPF framework and it can mean OnlyM crashes when playing mp4 files in windowed mode on a secondary monitor. If you experience this, a solution is to launch OnlyM with the "--nogpu" command-line parameter.
+**NOTE:** When using windowed mode, OnlyM will fail to render the H.264 video codec on some display drivers when the media window is enitrely outside of the pimary display device. This is caused by a bug in the Microsoft WPF framework and it can mean OnlyM crashes when playing mp4 files in windowed mode on a secondary monitor. If you experience this, one solution is to use the FFMPEG rendering engine (see Settings | Video). Another solution is to launch OnlyM with the "--nogpu" command-line parameter.
 
 **Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown. This option is disabled when you choose "JW Library compatibility mode" since JW Library must be allowed to display media on the same monitor.
 
