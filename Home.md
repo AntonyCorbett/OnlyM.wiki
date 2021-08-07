@@ -1,4 +1,4 @@
-This page provides brief instructions on using the OnlyM media playback software. It runs on Windows 10 and requires .NET framework 4.7
+This page provides brief instructions on using the OnlyM media playback software. It runs on Windows 10 and requires .NET 5
 
 # Installation
 
