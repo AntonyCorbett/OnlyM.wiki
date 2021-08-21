@@ -5,9 +5,7 @@ This page provides brief instructions on using the OnlyM media playback software
 You have two installation options:
 
 1. Download and run the [OnlyMSetup.exe](https://github.com/AntonyCorbett/OnlyM/releases/latest) file. OnlyM doesn't install system DLLs, register files or otherwise mess with your system. When installation is complete, run OnlyM from the desktop shortcut or Windows Start menu.
-1. Download the [OnlyMPortable.zip](https://github.com/AntonyCorbett/OnlyM/releases/latest) file and extract the archive to a folder on your PC. Then just open the folder and launch the OnlyM.exe application.
-
-You may also need to download and install the Microsoft .NET 5.0 Desktop runtime (x86) from [here](https://dotnet.microsoft.com/download/dotnet/5.0/runtime). **Note that it's the _desktop x86_ version that you need!**
+1. Download the [OnlyMPortable.zip](https://github.com/AntonyCorbett/OnlyM/releases/latest) file and extract the archive to a folder on your PC. Then just open the folder and launch the OnlyM.exe application. If you choose this option, you may also need to download and install the Microsoft .NET 5.0 Desktop runtime (x86) from [here](https://dotnet.microsoft.com/download/dotnet/5.0/runtime). **Note that it's the _desktop x86_ version that you need!**
 
 If Windows or your Anti-Virus tools complain about OnlyM software, please see this note about [[Malware]].
 
