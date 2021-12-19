@@ -124,7 +124,7 @@ Note - if your requirements always involve playing a video from start to end the
 
 # Operation
 
-## General
+## File Management
 
 Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop media files (or URLs that point to media files) into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically by file name; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc. Also see [[here|Calendar Folders]] for details of calendar sub-folders.
 
