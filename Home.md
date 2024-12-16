@@ -1,11 +1,11 @@
-This page provides brief instructions on using the OnlyM media playback software. It runs on Windows 10 and requires .NET 5
+This page provides brief instructions on using the OnlyM media playback software. It runs on Windows 10+
 
 # Installation
 
 You have two installation options:
 
 1. Download and run the [OnlyMSetup.exe](https://github.com/AntonyCorbett/OnlyM/releases/latest) file. OnlyM doesn't install system DLLs, register files or otherwise mess with your system. When installation is complete, run OnlyM from the desktop shortcut or Windows Start menu.
-1. Download the [OnlyMPortable.zip](https://github.com/AntonyCorbett/OnlyM/releases/latest) file and extract the archive to a folder on your PC. Then just open the folder and launch the OnlyM.exe application. If you choose this option, you may also need to download and install the Microsoft .NET 5.0 Desktop runtime (x86) from [here](https://dotnet.microsoft.com/download/dotnet/5.0/runtime). **Note that it's the _desktop x86_ version that you need!**
+1. Download the [OnlyMPortable.zip](https://github.com/AntonyCorbett/OnlyM/releases/latest) file and extract the archive to a folder on your PC. Then just open the folder and launch the OnlyM.exe application.
 
 If Windows or your Anti-Virus tools complain about OnlyM software, please see this note about [[Malware]].
 
@@ -36,13 +36,9 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => Always on top (windowed)** - When in windowed mode, this option forces the media window to remain on top of other windows.
 
-**Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown. This option is disabled when you choose "JW Library compatibility mode" since JW Library must be allowed to display media on the same monitor.
+**Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown.
 
 **Display => Include "Blank Screen" item** - If checked, an item entitled "Blank Screen" is shown at the top of the media list. Note that this option is only available when there is no "Permanent backdrop", and it allows you to blank the screen in between media playback where appropriate.
-
-**Display => JW Library compatibility mode** - If checked, OnlyM will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the media display. See more information [[here|JW-Library-Compatibility]]. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitor.
-
-Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] which offers a better solution to the interoperation between JW Library and other media applications like OnlyM. If you use JwlMediaWin then you don't need to enable JW Library compatibility mode.
 
 ### Media Files
 
