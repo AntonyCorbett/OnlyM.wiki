@@ -140,7 +140,7 @@ Note that you _don't_ need Chrome or other Chromium-based browser installed on y
 
 ### Website Caveats
 
-There are no plugins installed so by default it won't play Flash video (but works with HTML 5 media). There is no provision to download files using the browser (if you click a download link nothing will happen). Any regular web page links will be followed and the link appears in the presentation window - there is no way to open additional tabs or browsers.
+There are no plugins installed so by default it won't play some media. There is no provision to download files using the browser (if you click a download link nothing will happen). Any regular web page links will be followed and the link appears in the presentation window - there is no way to open additional tabs or browsers.
 
 ## Command-Line Options
 
