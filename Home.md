@@ -88,7 +88,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 ### Videos and Audio
 
-**Videos and Audio => Rendering Engine** - Select either "Media Foundation" (the default) or "Ffmpeg". Media Foundation is less resource intensive but Ffmpeg can play more types of video file without having to install special codecs.
+**Videos and Audio => Rendering Engine** - Select either "Media Foundation" (the default) or "Ffmpeg". Media Foundation is less resource intensive but Ffmpeg can play more types of video file without having to install special codecs (e.g. Ffmpeg can render webm videos whereas Media Foundation cannot).
 
 **Videos and Audio => Show subtitles if available** - If checked, OnlyM displays subtitles if they are found in the video. You can toggle this option even while a video is playing.
 
