@@ -84,7 +84,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Images => Cache images** - If checked, OnlyM caches recently used images (default is on).
 
-**Images => Auto-rotate** - If checked, OnlyM automatically rotates images according to any embedded EXIF metadata. The images files (stored in the media folder) will actually be modified and the EXIF data removed.
+**Images => Auto-rotate** - If checked, OnlyM automatically rotates images according to any embedded EXIF metadata. The images files (stored in the media folder) will actually be modified and the EXIF data removed. Note that image auto-rotation doesn't currently work for HEIC/HEIF images.
 
 ### Videos and Audio
 
@@ -129,6 +129,8 @@ You can use the Windows Snipping Tool to take a screenshot (WIN+SHIFT+S) and the
 Display media using the Play / Stop button. Note that it is possible to show image files and play audio files simultaneously. 
 
 If the Command Panel is enabled (see Settings page => Media Files => Enable command panel), you can open an item's command panel and use the **Hide** and **Delete** buttons.
+
+HEIC/HEIF image support is only available if you install the Windows HEIF Image Extensions from the Microsoft app store.
 
 See also [[Slideshows]].
 
