@@ -124,7 +124,9 @@ Note - if your requirements always involve playing a video from start to end the
 
 ## File Management
 
-Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop or copy/paste media files (or URLs that point to media files) into the main window in which case copies of the files are made in the media folder. The media items are sorted alphabetically by file name; there is no provision for reordering other than by renaming the files, e.g. by prefixing with "01...", "02...", etc. Also see [[here|Calendar Folders]] for details of calendar sub-folders.
+Manage files using Windows Explorer (click the Folder button at the bottom of the main window). You can also drag and drop or copy/paste media files (or URLs that point to media files) into the main window, in which case copies of the files are made in the media folder. By default, the media items are sorted alphabetically by file name, and you can enforce the order by naming the files, e.g. by prefixing with "01...", "02...", etc. Also see [[here|Calendar Folders]] for details of calendar sub-folders.
+
+OnlyM also supports a manual sort mode (see Settings => Media files => Sort mode). Manual lets you drag media items into your preferred order. OnlyM remembers the order for each media folder. Select "Show toggle button" to display a sort-mode button above the media list.
 
 You can use the Windows Snipping Tool to take a screenshot (WIN+SHIFT+S) and then paste (CTRL+V) it into OnlyM.
 
