@@ -50,6 +50,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Media Files => Enable command panel** - If checked, OnlyM displays a command panel button to the left of the media items. The panel contains commands to Hide and Delete the item. Note that the Delete command actually removes the file from disk.
 
+**Media Files => Sort mode** - Select either Auto or Manual sort mode. Auto sorts media alphabetically. Manual lets you drag media items into your preferred order.
+
 **Media Files => Maximum number of items** - OnlyM is _not_ designed to manage hundreds of media items. If you specify a media folder that contains a large number of files it may take a little while for the application to display the items and thumbnail images. You can set a suitable limit here. The default value is 50.
 
 **Media Files => Purge Thumbnail Cache** - OnlyM maintains a cache of thumbnail images. You can purge the cache using this command (generally only needed if there appear to be problems with thumbnail display). 
