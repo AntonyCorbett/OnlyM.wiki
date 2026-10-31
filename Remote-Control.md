@@ -46,7 +46,13 @@ The page shows:
 
 If a PIN is set, you will be asked for it when you open the page. A PIN is 4-8 digits in Local LAN mode (optional) and 6-8 digits in Cloudflare mode (required). You stay signed in while you use the remote; after 30 minutes without any request from the page, or 12 hours after signing in, the session expires and the page asks for the PIN again.
 
-**Next** / **Previous** (and tapping an item) work while something is playing: like an operator would, the remote first stops a playing video or audio item, then starts the requested item. If the item can't be started, the page shows a short error message (the API returns HTTP 409 with an `error` text).
+**Next** / **Previous** (and tapping an item) work while something is playing. The remote follows the same rules as the operator window, but where the operator would have to stop an item first, the remote stops it for you and then starts the requested item:
+
+- A playing video is stopped before anything else starts.
+- A playing audio item is stopped before another video or audio item starts. Images, slideshows, web pages and PDFs show over it and leave it playing.
+- A rolling slideshow, web page or PDF is stopped before an image, video, slideshow, web page or PDF starts. Only audio can start alongside it.
+
+If the item can't be started, the page shows a short error message (the API returns HTTP 409 with an `error` text).
 
 **Pause / Resume.** The pause button is enabled only while a video or audio item is playing. It works like the operator's pause button. While the item is paused, the button changes to Resume and the header reads "Paused". `POST /api/pause` toggles pause on the playing item. If nothing is playing, it does nothing.
 
