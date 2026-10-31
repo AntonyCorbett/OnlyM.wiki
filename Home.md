@@ -110,6 +110,10 @@ Note - if your requirements always involve playing a video from start to end the
 
 **Margins** - Specify any screen margins when rendering videos, images and websites. This can be useful if your media display is a projector and you prefer to restrict media to a small portion of the screen.
 
+### Remote Control
+
+**Remote Control** - If checked, OnlyM serves a simple web page that lets another device (phone, tablet, or another PC) control playback, either on the local network or through a temporary Cloudflare tunnel. The feature is off by default. See [[Remote Control]] for details.
+
 ### Miscellaneous
 
 **Miscellaneous => Current date** - When OnlyM is launched, this is always set to the current date. The date is used when establishing which (if any) calendar sub-folder is to be used. You should only need to change the date when testing that your [[Calendar Folders]] are configured correctly.
