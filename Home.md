@@ -1,4 +1,4 @@
-This page provides brief instructions on using the OnlyM media playback software. It runs on Windows 10+
+This page provides brief instructions on using the OnlyM media playback software. It runs on Windows 10+.
 
 # Installation
 
