@@ -6,5 +6,3 @@ OnlyM can be used in a portable way, i.e. it can be installed and run from a USB
 1. Place any media you need in the USB drive's **Media** folder.
 
 You can now run OnlyM from the start.cmd file on the USB drive. Your PC doesn't need to have OnlyM installed on it.
-
-**Note that the PC must have .NET 5 x86 desktop runtime installed.**
