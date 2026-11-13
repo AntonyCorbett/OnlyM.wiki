@@ -38,7 +38,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => Permanent backdrop** - If checked, OnlyM will display a permanent black backdrop on the media monitor - even when no media is being shown. This option is on by default.
 
-**Display => Include "Blank Screen" item** - If checked, an item entitled "Blank Screen" is shown at the top of the media list. Note that this option is only available when there is no "Permanent backdrop", and it allows you to blank the screen in between media playback where appropriate.
+**Display => Include "Blank Screen" item** - If checked, an item entitled "Blank Screen" is shown at the top of the media list. Note that this option is only available when there is no "Permanent backdrop", and it allows you to blank the screen in between media playback where appropriate. If you also use JW Library on the same display, see [[JW Library Compatibility]].
 
 ### Media Files
 
