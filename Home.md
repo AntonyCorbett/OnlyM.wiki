@@ -75,6 +75,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 The delete commands ask for confirmation and skip any item that is currently being displayed or played.
 
+**Media Files => Show 'played' indicators** - If checked, OnlyM marks each media item with a small green tick once it has been played, to help you choose the next item. Indicators last for the current session only (they survive list refreshes and folder changes, but are cleared when OnlyM is closed). Click an item's tick to clear it, or use the "Reset played indicators" button above the media list (also available in the media list menu) to clear them all. This option is off by default.
+
 **Media Files => Purge Thumbnail Cache** - OnlyM maintains a cache of thumbnail images. You can purge the cache using this command (generally only needed if there appear to be problems with thumbnail display). 
 
 ### Web
