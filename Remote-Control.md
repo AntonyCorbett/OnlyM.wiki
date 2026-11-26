@@ -1,4 +1,4 @@
-OnlyM can optionally expose a simple HTTP remote so another device (phone, tablet, or another PC) can control media playback.
+OnlyM can optionally expose a simple HTTP remote so another device (phone, tablet, or another PC) can control media playback using a web browser. If you are looking for a dedicated remote control app for iOS or Android please see [here](https://onlym.app/).
 
 The feature is **off by default**.
 
