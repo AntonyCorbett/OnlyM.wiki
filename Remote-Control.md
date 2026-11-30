@@ -68,6 +68,10 @@ If the item can't be started, the page shows a short error message (the API retu
 
 **Media list.** Each `/api/media` entry has `id`, `name`, `type`, `durationSeconds`, `isActive`, `isPaused`, `hasThumbnail` and `canPreview` (true for images, videos and slideshows; `/api/preview/{id}` returns HTTP 404 for other items). For a slideshow `slideCount` is the number of slides and `subtitle` is the operator card's localised text, e.g. "(contains 6 slides)" (`subtitle` is null until the slides have been counted). Both are null for other media.
 
+**Version.** From 2.7.0.14, `/api/status` includes `version`, OnlyM's version as four numbers, e.g. `"version": "2.7.0.14"`. Use it if your client has to allow for behaviour that differs between versions: compare it number by number, not as text (2.7.0.10 is later than 2.7.0.9). Versions before 2.7.0.14 don't send it, so treat a missing `version` as 2.7.0.13 or earlier. Recent behaviour changes:
+
+- 2.7.0.13: **Next** / **Previous** step past active audio next to the item on screen instead of landing on it (see *Audio behind the picture*), and can return HTTP 409 if those items can't be stopped in time. `/api/preview/{id}` returns a large picture for videos and slideshows as well as images. Earlier versions returned the small thumbnail for videos and slideshows. `/api/thumbnails/{id}` sends an `ETag` and the real `Content-Type` (often PNG). Before this it always said JPEG.
+
 **Staying up to date.** The page asks for `/api/status` with only one request in flight at a time, so replies can't pile up or arrive out of order on a slow network or through the tunnel. It asks every 500 ms while a video or audio item is playing and every 2 seconds otherwise. After a command it asks again straight away. The media list is reloaded every 10 seconds (and with **Refresh**). It is redrawn only when it has changed, so thumbnails aren't reloaded each time. Status requests time out after 4 seconds and other requests after 10 seconds. If OnlyM can't be reached, the header shows "Connection lost" (or "Request timed out") and the page retries less often, backing off to every 5 seconds until the connection is back. The page stops polling while it is hidden (for example a background tab or a locked phone) and refreshes as soon as it is visible again.
 
 **API summary.** All endpoints are under `/api/`, return JSON (except images) and need a signed-in session when a PIN is set:
@@ -76,7 +80,7 @@ If the item can't be started, the page shows a short error message (the API retu
 |---|---|---|
 | POST | `/api/login` | Sign in with the PIN (body at most 1 KB) |
 | GET | `/api/media` | Media list |
-| GET | `/api/status` | What's playing and what's on screen, position, slide, volume |
+| GET | `/api/status` | What's playing and what's on screen, position, slide, volume, OnlyM version |
 | POST | `/api/play/{id}` | Start an item |
 | POST | `/api/stop` | Stop the current item |
 | POST | `/api/pause` | Pause / resume the current video or audio |
