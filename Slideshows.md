@@ -9,7 +9,7 @@ There are two ways to make a slideshow:
 
 ## Making a slideshow from OnlyV
 
-When you drag more than one image from OnlyV into the OnlyM window, OnlyM makes a slideshow from them instead of adding them as separate images. It is saved in the media folder and named after the scripture. The first slide fades in, and the other slides change without fading. The slideshow doesn't play itself: use **Next slide** and **Previous slide**.
+When you drag more than one image from OnlyV into the OnlyM window, OnlyM makes a slideshow from them instead of adding them as separate images. It is saved in the media folder and named after the scripture. The first slide fades in and the last slide fades out. The other slides change without fading. The slideshow doesn't play itself: use **Next slide** and **Previous slide**.
 
 To change it later (for example to make it play itself), open it in Slide Manager. It is in the OnlyM media folder.
 
@@ -38,7 +38,7 @@ Drag image files from Windows Explorer onto the Slide Manager window. You can al
 
 Images are added in the order Windows supplies them, which normally follows the order of your selection. Each new slide is named after its image file and has all four fade options switched on (see [Editing a slide](#editing-a-slide)).
 
-When you save, each image is stored in the slideshow file as a JPEG, scaled to fit within 1920 x 1080 pixels. Images are rotated according to their EXIF orientation information (as set by most cameras and phones). For the best result, use images with the same shape as the screen (usually 16:9). Other shapes are shown with black bars, as OnlyM shows other images.
+When you save, each image is stored in the slideshow file as a JPEG, scaled to fit within 1920 x 1080 pixels. Images are rotated according to their EXIF orientation information (as set by most cameras and phones). Only the copy in the slideshow is rotated, and your original image files are not changed. Before version 2.7.0.14, Slide Manager overwrote an original JPEG file with a rotated copy when it needed rotating. For the best result, use images with the same shape as the screen (usually 16:9). Other shapes are shown with black bars, as OnlyM shows other images.
 
 The slideshow file holds its own copy of every image, so you can move or delete the original image files afterwards, or copy the slideshow to another computer. From version 2.7.0.14, Slide Manager makes the thumbnail from the copy in the slideshow file when an original image can no longer be found. Earlier versions left such a slide out of the list, so OnlyM showed more slides than Slide Manager. If you reordered the slides in an earlier version, the hidden slides were then removed from the file when you saved.
 
